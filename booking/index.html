@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tempahan Sesi | CS Therapy</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+  <main class="cs-wrap">
+    <header class="cs-head">
+      <p class="eyebrow">CS THERAPY</p>
+      <h1>Tempahan Sesi</h1>
+      <p class="intro">Sila lengkapkan maklumat untuk membuat permohonan sesi. Tempahan hanya disahkan selepas kelulusan pihak kaunselor.</p>
+    </header>
+
+    <form id="bookingForm" class="panel" novalidate>
+      <section>
+        <h2>1. Maklumat Pendaftaran</h2>
+        <div class="grid">
+          <label>Nama penuh
+            <input name="fullName" autocomplete="name" required maxlength="120">
+          </label>
+          <label>Tarikh lahir
+            <input name="dob" type="date" required>
+          </label>
+          <label>Jantina
+            <select name="gender" required>
+              <option value="">Pilih</option><option value="L">Lelaki</option><option value="P">Perempuan</option>
+            </select>
+          </label>
+          <label>Fakulti / Pusat Pengajian
+            <input name="faculty" required maxlength="150">
+          </label>
+          <label>Nombor WhatsApp
+            <input name="whatsapp" type="tel" autocomplete="tel" placeholder="Contoh: 60123456789" required>
+          </label>
+          <label>E-mel
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Jenis Perkhidmatan</h2>
+        <label>Kategori
+          <select name="category" required>
+            <option value="">Pilih kategori</option>
+            <option value="KKI">KKI — Kaunseling Individu</option>
+            <option value="KBI">KBI — Bimbingan Individu</option>
+            <option value="KKK">KKK — Kaunseling Kelompok</option>
+            <option value="KBK">KBK — Bimbingan Kelompok</option>
+          </select>
+        </label>
+      </section>
+
+      <section>
+        <h2>3. Pilihan Tarikh dan Masa</h2>
+        <label>Tarikh pilihan
+          <input name="date" id="appointmentDate" type="date" required>
+        </label>
+        <div id="routineArea" class="slot-area">
+          <p class="hint">Temu janji rutin: Jumaat dan Sabtu sahaja. Setiap sesi berlangsung selama 90 minit.</p>
+          <div id="slotList" class="slots"><p class="muted">Pilih tarikh untuk melihat slot.</p></div>
+        </div>
+
+        <div class="outreach">
+          <label class="outreach-choice">
+            <input type="radio" name="appointmentType" value="Outreach">
+            <span><strong>Special Request — Outreach</strong><small>Permohonan khas; bukan slot temu janji rutin.</small></span>
+          </label>
+          <p class="outreach-note">Khas untuk pelajar Fakulti Perubatan UniSHAMS yang sedang menjalani latihan praktikal di Hospital Sultan Abdul Halim (HSAH) sahaja.</p>
+          <label>Maklumat penempatan praktikal di HSAH
+            <textarea name="outreachDetails" rows="3" maxlength="500" placeholder="Nyatakan maklumat ringkas penempatan untuk semakan pihak kaunselor."></textarea>
+          </label>
+          <p class="hint">Masa Outreach akan diselaraskan oleh kaunselor. Pemohon perlu menunggu pengesahan kelayakan dan jadual.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. Persetujuan Notifikasi</h2>
+        <label class="check"><input type="checkbox" name="consentWhatsApp" required> Saya bersetuju menerima notifikasi berkaitan tempahan melalui WhatsApp.</label>
+        <label class="check"><input type="checkbox" name="consentEmail" required> Saya bersetuju menerima notifikasi berkaitan tempahan melalui e-mel.</label>
+        <p class="hint">Notifikasi hanya akan berfungsi selepas penyedia perkhidmatan WhatsApp dan e-mel disambungkan.</p>
+      </section>
+
+      <button id="submitBtn" type="submit">Hantar Permohonan</button>
+      <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+    </form>
+    <footer>CS Therapy · Maklumat pendaftaran hanya untuk pengurusan tempahan oleh pihak yang diberi kuasa.</footer>
+  </main>
+  <script src="booking.js"></script>
+</body>
+</html>
