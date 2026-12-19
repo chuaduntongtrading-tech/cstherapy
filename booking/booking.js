@@ -2,7 +2,7 @@
  * Configure API_URL with the deployed Apps Script Web App /exec URL.
  * Keep ADMIN_KEY out of this file. This is the public booking interface only.
  */
-const API_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_EXEC_URL_HERE";
+const API_URL = "https://script.google.com/macros/s/AKfycbxlAgyuFKgjphjX3BbPGr6uXvXREHdVGsWn7PkLVaNsWJJFm9-LIDB0E4ess-7-vKw8KA/exec";
 
 const form = document.getElementById("bookingForm");
 const dateInput = document.getElementById("appointmentDate");
