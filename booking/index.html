@@ -8,8 +8,10 @@
 </head>
 <body>
   <main class="cs-wrap">
+    <a class="close-booking" href="../" aria-label="Kembali ke laman utama CS Therapy" title="Kembali ke laman utama">×</a>
     <header class="cs-head">
-      <p class="eyebrow">CS THERAPY</p>
+      <img class="cs-logo" src="../assets/logo-cs.png" alt="Logo rasmi CS Therapy">
+      <p class="eyebrow">OCCUPATIONAL THERAPY · GUIDANCE &amp; CONSULTATION</p>
       <h1>Tempahan Sesi</h1>
       <p class="intro">Sila lengkapkan maklumat untuk membuat permohonan sesi. Tempahan hanya disahkan selepas kelulusan pihak kaunselor.</p>
     </header>
@@ -29,14 +31,30 @@
               <option value="">Pilih</option><option value="L">Lelaki</option><option value="P">Perempuan</option>
             </select>
           </label>
-          <label>Fakulti / Pusat Pengajian
-            <input name="faculty" required maxlength="150">
+          <label>Status / Hubungan
+            <select name="clientStatus" required>
+              <option value="">Pilih status</option>
+              <option value="Pelajar UniSHAMS">Pelajar UniSHAMS</option>
+              <option value="Staf UniSHAMS">Staf UniSHAMS</option>
+              <option value="Orang awam selain UniSHAMS">Orang awam selain UniSHAMS</option>
+            </select>
+          </label>
+          <label>Kulliyyah / Fakulti UniSHAMS
+            <select name="faculty" required>
+              <option value="">Pilih Kulliyyah / Fakulti</option>
+              <option value="Kulliyyah Syariah & Undang-Undang">Kulliyyah Syariah &amp; Undang-Undang — Syariah, kehakiman/guaman syarie dan pengajian berkaitan</option>
+              <option value="Kulliyyah Usuluddin, Sains al-Quran dan Bahasa Arab">Kulliyyah Usuluddin, Sains al-Quran dan Bahasa Arab — Usuluddin, tahfiz al-Quran &amp; qiraat, bahasa Arab</option>
+              <option value="Kulliyyah Kewangan Islam, Sains Pengurusan dan Hospitaliti">Kulliyyah Kewangan Islam, Sains Pengurusan dan Hospitaliti — Perakaunan, pentadbiran, kewangan Islam, kulinari, hotel dan pelancongan</option>
+              <option value="Kulliyyah Perubatan & Sains Kesihatan">Kulliyyah Perubatan &amp; Sains Kesihatan — Perubatan (MBBS), kejururawatan dan sains kesihatan</option>
+              <option value="Kulliyyah Kaunseling, Pendidikan dan Sains Sosial">Kulliyyah Kaunseling, Pendidikan dan Sains Sosial — Kaunseling, pendidikan (seperti DPLI) dan sains sosial</option>
+              <option value="Bukan UniSHAMS / Tidak berkenaan">Bukan UniSHAMS / Tidak berkenaan</option>
+            </select>
           </label>
           <label>Nombor WhatsApp
             <input name="whatsapp" type="tel" autocomplete="tel" placeholder="Contoh: 60123456789" required>
           </label>
           <label>E-mel
-            <input name="email" type="email" autocomplete="email" required>
+            <input name="email" type="email" autocomplete="email" placeholder="Contoh: namaanda@gmail.com" required>
           </label>
         </div>
       </section>
@@ -87,7 +105,10 @@
       <button id="submitBtn" type="submit">Hantar Permohonan</button>
       <p id="formStatus" class="status" role="status" aria-live="polite"></p>
     </form>
-    <footer>CS Therapy · Maklumat pendaftaran hanya untuk pengurusan tempahan oleh pihak yang diberi kuasa.</footer>
+    <footer>
+      <img class="footer-logo" src="../assets/logo-cs.png" alt="Logo rasmi CS Therapy">
+      <span>Maklumat pendaftaran hanya untuk pengurusan tempahan oleh pihak yang diberi kuasa.</span>
+    </footer>
   </main>
   <script src="booking.js"></script>
 </body>
